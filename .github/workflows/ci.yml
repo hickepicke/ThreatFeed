@@ -2,7 +2,7 @@ name: CI
 
 on:
   # Pull requests only: running on branch pushes too made every PR update run twice.
-  # main is covered by the deploy workflow, which runs the same checks.
+  # master is covered by the deploy workflow, which runs the same checks.
   pull_request:
   workflow_dispatch:
 

@@ -24,7 +24,7 @@ npm run world-map    # regenerate public/data/world-map.json
 ```
 
 CI (`ci.yml`): `npm ci`, `npm run lint`, `npm test`, `npm run build` on Node 22. `deploy.yml` runs **every 30
-minutes** and on push to `main`: test → snapshot → build → deploy to Pages.
+minutes** and on push to `master`: test → snapshot → build → deploy to Pages.
 
 ## Architecture
 

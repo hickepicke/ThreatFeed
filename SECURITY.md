@@ -18,4 +18,4 @@ Of particular interest: script execution through feed content (all feed HTML is 
 
 ## Supported versions
 
-Only the latest version on the `main` branch receives security fixes.
+Only the latest version on the `master` branch receives security fixes.
